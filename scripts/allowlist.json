@@ -1,0 +1,13 @@
+{
+  "allow": [
+    "react",
+    "react-dom",
+    "@playwright/test",
+    "@types/react",
+    "@types/react-dom",
+    "@vitejs/plugin-react",
+    "typescript",
+    "vite",
+    "vitest"
+  ]
+}

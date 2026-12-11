@@ -1,0 +1,29 @@
+{
+  "name": "after-action-log",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "记下每次管理决策的依据，九十天后看自己判得准不准。",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node scripts/inline-build.mjs && node scripts/check-offline.mjs dist package.json scripts/allowlist.json index.html --dist",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "check:offline": "node scripts/check-offline.mjs src package.json scripts/allowlist.json index.html",
+    "test:offline": "playwright test",
+    "screenshots": "node scripts/make-screenshots.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8"
+  }
+}
